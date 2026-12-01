@@ -1,0 +1,9 @@
+---
+title: "Shark Attacks"
+---
+
+The Global Shark Attack File is a worldwide record of reported encounters between sharks and people. Maintained by the Shark Research Institute, it documents details such as where an encounter happened, what the person was doing, and whether it was fatal. This site explores a historical snapshot of those records.
+
+A shark bite can make national headlines, while an ordinary day at the beach rarely gets a mention. That imbalance can make bites seem more common than they are. Shark bites are rare, even though the stories about them can be hard to forget.
+
+Open **Map** to see how many attacks were recorded by country. On **Trends**, you can compare fatal and non-fatal attacks across activities such as surfing and swimming. The chart includes activities with at least 50 incidents whose outcomes are known.
