@@ -9,3 +9,12 @@ website:
         text: Home
 
 format: html
+execute:
+  echo: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: map.qmd
+        text: Map
+        
