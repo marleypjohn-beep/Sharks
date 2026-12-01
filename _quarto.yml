@@ -7,14 +7,13 @@ website:
     left:
       - href: index.qmd
         text: Home
-
-format: html
-execute:
-  echo: false
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
       - href: map.qmd
         text: Map
-        
+      - href: trends.qmd
+        text: Trends
+
+format: html
+
+execute:
+  echo: false
+  

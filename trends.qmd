@@ -1,0 +1,35 @@
+---
+title: "Trends"
+---
+
+```{r}
+#| message: false
+
+library(tidyverse)
+```
+
+```{r}
+attacks <- read_rds("data/attacks.rds")
+```
+
+```{r}
+attacks |>
+  filter(!is.na(Activity), Fatal_clean %in% c("Fatal", "Non-fatal")) |>
+  add_count(Activity, name = "activity_total") |>
+  filter(activity_total >= 50) |>
+  count(Activity, Fatal_clean, name = "attack_count") |>
+  ggplot(aes(
+    x = attack_count,
+    y = fct_reorder(Activity, attack_count, .fun = sum),
+    fill = Fatal_clean
+  )) +
+  geom_col() +
+  scale_fill_manual(values = c("Fatal" = "#B8433E", "Non-fatal" = "#176B87")) +
+  labs(
+    title = "Fatal and non-fatal shark attacks by activity",
+    x = "Number of attacks",
+    y = "Activity",
+    fill = "Outcome"
+  ) +
+  theme_minimal()
+```
